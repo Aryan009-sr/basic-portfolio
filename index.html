@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>It's My Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#contact">contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>This is beginner friendly website I am developing to deepen my understanding regarding basics of HTML and Css.</p>
+    </section>
+
+    <section>
+        <div id="Projects">
+            <h3 class="project">Weather forecast application</h3>
+            <p>A simple weather forecast application which shows you 5 day forecast, current weather details, fetch weather details by city.</p>
+        </div>
+        <div>
+            <h3 class="project">Youtube-clone-MERN</h3>
+            <p>Developed this interactive cloned version of youtube using MERN Stack. From the interactive user interface to building backend server for fetching stored data was built in this project showcasing the full stack development functionalities.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Contact me business related queries</h2>
+        <form>
+            <label for="name">Name: </label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email: </label>
+            <input type="email" id="email" name="email">
+
+            <label for="message">Message: </label>
+            <textarea name="message" id="message"></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>@ 2025 Portfolio by Rajput.All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
